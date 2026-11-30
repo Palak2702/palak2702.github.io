@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, sans-serif">
+<rect width="800" height="400" fill="#0b1220"/>
+<text x="400" y="40" fill="#e2e8f0" font-size="22" text-anchor="middle" font-weight="600">Production Incident: Root-Cause Analysis</text>
+<g font-size="14" text-anchor="middle" fill="#e2e8f0">
+<rect x="40" y="90" width="160" height="70" rx="8" fill="#7f1d1d"/><text x="120" y="122">Schema change on</text><text x="120" y="142">11M+ row table</text>
+<rect x="250" y="90" width="160" height="70" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="330" y="122">InnoDB full rebuild</text><text x="330" y="142">+ metadata lock</text>
+<rect x="460" y="90" width="160" height="70" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="540" y="122">Stuck operation</text><text x="540" y="142">killed safely</text>
+<rect x="250" y="230" width="300" height="70" rx="8" fill="#14532d"/><text x="400" y="262">Service restored using a</text><text x="400" y="282">ranged backup strategy</text>
+</g>
+<g stroke="#38bdf8" stroke-width="2"><line x1="200" y1="125" x2="250" y2="125"/><line x1="410" y1="125" x2="460" y2="125"/><line x1="540" y1="160" x2="400" y2="230"/></g>
+<text x="400" y="350" fill="#38bdf8" font-size="14" text-anchor="middle">Lesson: check lock impact and rebuild cost before running schema changes on large tables.</text>
+</svg>

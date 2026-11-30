@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, sans-serif">
+<rect width="800" height="400" fill="#0b1220"/>
+<text x="400" y="40" fill="#e2e8f0" font-size="22" text-anchor="middle" font-weight="600">Jenkins CI/CD Pipeline</text>
+<g font-size="14" text-anchor="middle" fill="#e2e8f0">
+<rect x="20" y="170" width="130" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="85" y="206">GitHub push</text>
+<rect x="180" y="170" width="130" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="245" y="206">Jenkins build</text>
+<rect x="340" y="170" width="130" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="405" y="206">Docker image</text>
+<rect x="500" y="170" width="130" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="565" y="206">Docker Hub</text>
+<rect x="650" y="170" width="130" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/><text x="715" y="206">AWS EC2</text>
+</g>
+<g stroke="#38bdf8" stroke-width="2"><line x1="150" y1="200" x2="180" y2="200"/><line x1="310" y1="200" x2="340" y2="200"/><line x1="470" y1="200" x2="500" y2="200"/><line x1="630" y1="200" x2="650" y2="200"/></g>
+<rect x="450" y="290" width="200" height="50" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+<text x="550" y="320" fill="#e2e8f0" font-size="14" text-anchor="middle">NGINX → Amazon RDS</text>
+<line x1="715" y1="230" x2="650" y2="290" stroke="#94a3b8" stroke-width="2"/>
+<text x="400" y="380" fill="#38bdf8" font-size="14" text-anchor="middle">Automated build and deploy on every push. Deployment time cut by about 50%.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, sans-serif">
+<rect width="800" height="400" fill="#0b1220"/>
+<text x="400" y="40" fill="#e2e8f0" font-size="22" text-anchor="middle" font-weight="600">Blue-Green Deployment with NGINX on AWS EC2</text>
+<rect x="320" y="70" width="160" height="50" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="400" y="100" fill="#e2e8f0" font-size="15" text-anchor="middle">Users (HTTPS)</text>
+<line x1="400" y1="120" x2="400" y2="150" stroke="#38bdf8" stroke-width="2"/>
+<rect x="300" y="150" width="200" height="50" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="400" y="180" fill="#e2e8f0" font-size="15" text-anchor="middle">NGINX Load Balancer</text>
+<line x1="400" y1="200" x2="230" y2="250" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="400" y1="200" x2="570" y2="250" stroke="#94a3b8" stroke-width="2"/>
+<rect x="130" y="250" width="200" height="90" rx="8" fill="#1d4ed8" opacity="0.85"/>
+<text x="230" y="285" fill="#ffffff" font-size="16" text-anchor="middle" font-weight="600">BLUE (live)</text>
+<text x="230" y="310" fill="#dbeafe" font-size="13" text-anchor="middle">EC2 + Docker + Laravel</text>
+<rect x="470" y="250" width="200" height="90" rx="8" fill="#334155"/>
+<text x="570" y="285" fill="#cbd5e1" font-size="16" text-anchor="middle" font-weight="600">GREEN (new release)</text>
+<text x="570" y="310" fill="#94a3b8" font-size="13" text-anchor="middle">EC2 + Docker + Laravel</text>
+<text x="400" y="370" fill="#38bdf8" font-size="14" text-anchor="middle">Switch upstream in NGINX to cut over. Switch back to roll back in under 30 seconds.</text>
+</svg>

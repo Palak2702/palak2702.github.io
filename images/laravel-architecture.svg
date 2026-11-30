@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, sans-serif">
+<rect width="800" height="400" fill="#0b1220"/>
+<text x="400" y="40" fill="#e2e8f0" font-size="22" text-anchor="middle" font-weight="600">Multi-Tenant Laravel SaaS Architecture</text>
+<rect x="40" y="170" width="150" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="115" y="206" fill="#e2e8f0" font-size="14" text-anchor="middle">Vue.js 3 SPA</text>
+<rect x="250" y="170" width="170" height="60" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="335" y="198" fill="#e2e8f0" font-size="14" text-anchor="middle">Laravel REST API</text>
+<text x="335" y="216" fill="#94a3b8" font-size="12" text-anchor="middle">Sanctum · RBAC · Policies</text>
+<rect x="500" y="90" width="130" height="50" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+<text x="565" y="120" fill="#e2e8f0" font-size="14" text-anchor="middle">Queues / Jobs</text>
+<rect x="500" y="170" width="130" height="50" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+<text x="565" y="200" fill="#e2e8f0" font-size="14" text-anchor="middle">MySQL (RDS)</text>
+<rect x="500" y="250" width="130" height="50" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+<text x="565" y="280" fill="#e2e8f0" font-size="14" text-anchor="middle">AWS S3</text>
+<rect x="660" y="170" width="110" height="60" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+<text x="715" y="206" fill="#e2e8f0" font-size="14" text-anchor="middle">Payments</text>
+<g stroke="#38bdf8" stroke-width="2"><line x1="190" y1="200" x2="250" y2="200"/><line x1="420" y1="200" x2="500" y2="200"/><line x1="420" y1="190" x2="500" y2="115"/><line x1="420" y1="210" x2="500" y2="275"/><line x1="630" y1="195" x2="660" y2="195"/></g>
+<text x="400" y="370" fill="#38bdf8" font-size="14" text-anchor="middle">Role-based access for Admin, Instructor, Student, and Vendor roles. Signed S3 URLs for documents.</text>
+</svg>
