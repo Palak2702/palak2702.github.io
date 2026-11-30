@@ -3,133 +3,305 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palak | AWS & DevOps Engineer</title>
-<meta name="description" content="AWS Certified Solutions Architect helping teams deploy, secure, and optimize cloud infrastructure.">
+<title>Palak Khandelwal | Laravel Developer & AWS DevOps Engineer</title>
+<meta name="description" content="Palak Khandelwal: PHP Laravel projects, AWS deployments, CI/CD, Docker, Kubernetes, and production troubleshooting.">
 <style>
-  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+  :root { --bg:#0b1220; --card:#131c2e; --line:#23304a; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --accent2:#a78bfa; }
   * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-  header, section { padding:64px 20px; }
-  .wrap { max-width:960px; margin:0 auto; }
-  h1 { font-size:2.4rem; margin-bottom:8px; }
-  h2 { font-size:1.6rem; margin-bottom:20px; color:var(--accent); }
-  .tag { color:var(--accent); font-weight:600; }
-  p.lead { color:var(--muted); max-width:640px; margin:12px 0 24px; }
-  .btns a { display:inline-block; margin:6px 10px 6px 0; padding:10px 18px; border-radius:6px; text-decoration:none; font-weight:600; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+  nav { position:sticky; top:0; background:rgba(11,18,32,.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); z-index:10; }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; height:60px; }
+  nav .brand { font-weight:700; color:var(--text); text-decoration:none; }
+  nav .links a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:.95rem; }
+  nav .links a:hover { color:var(--accent); }
+  header.hero { padding:80px 0 60px; }
+  .eyebrow { color:var(--accent); font-weight:600; font-size:.9rem; letter-spacing:.04em; text-transform:uppercase; }
+  h1 { font-size:2.6rem; line-height:1.15; margin:10px 0 14px; }
+  .lead { color:var(--muted); max-width:680px; font-size:1.08rem; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 18px; min-width:150px; }
+  .stat b { display:block; font-size:1.4rem; color:var(--accent); }
+  .stat span { color:var(--muted); font-size:.85rem; }
+  .btns a { display:inline-block; margin:18px 10px 0 0; padding:11px 20px; border-radius:6px; text-decoration:none; font-weight:600; }
   .btn-primary { background:var(--accent); color:var(--bg); }
   .btn-ghost { border:1px solid var(--accent); color:var(--accent); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
-  .card { background:var(--card); border-radius:10px; padding:22px; }
-  .card img { width:100%; height:160px; object-fit:cover; border-radius:6px; margin-bottom:14px; background:#0b1220; }
-  .card h3 { font-size:1.1rem; margin-bottom:8px; }
-  .card p { color:var(--muted); font-size:.95rem; }
-  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-  .chips span { background:#0b1220; color:var(--accent); font-size:.8rem; padding:4px 10px; border-radius:20px; }
-  ul.checks { list-style:none; }
-  ul.checks li { margin-bottom:10px; color:var(--muted); }
-  ul.checks li::before { content:"✔ "; color:var(--accent); }
-  footer { text-align:center; color:var(--muted); padding:32px 20px; font-size:.9rem; }
-  a { color:var(--accent); }
+  section { padding:56px 0; border-top:1px solid var(--line); }
+  h2 { font-size:1.75rem; margin-bottom:8px; }
+  .sub { color:var(--muted); margin-bottom:28px; }
+  .tabs { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:28px; }
+  .tabs button { background:var(--card); color:var(--muted); border:1px solid var(--line); padding:10px 18px; border-radius:8px; cursor:pointer; font-size:.95rem; font-weight:600; }
+  .tabs button.active { color:var(--bg); background:var(--accent); border-color:var(--accent); }
+  .group-title { font-size:1.1rem; color:var(--accent2); margin:34px 0 14px; font-weight:700; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; height:auto; display:block; background:#0b1220; }
+  .card .body { padding:20px; display:flex; flex-direction:column; flex:1; }
+  .card h3 { font-size:1.05rem; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:.93rem; }
+  .card ul { color:var(--muted); font-size:.92rem; margin:8px 0 0 18px; }
+  .card ul li { margin-bottom:4px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:14px; }
+  .chips span { background:#0b1220; color:var(--accent); font-size:.76rem; padding:3px 9px; border-radius:20px; border:1px solid var(--line); }
+  .hidden { display:none !important; }
+  .about p { color:var(--muted); max-width:720px; margin-bottom:14px; }
+  .certs { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+  .certs span { border:1px solid var(--accent); color:var(--accent); padding:8px 14px; border-radius:8px; font-size:.9rem; }
+  .contact-links a { display:inline-block; margin:6px 12px 0 0; color:var(--accent); text-decoration:none; font-weight:600; }
+  footer { text-align:center; color:var(--muted); padding:30px 20px; border-top:1px solid var(--line); font-size:.9rem; }
+  @media (max-width:640px) { h1 { font-size:2rem; } nav .links a { margin-left:12px; font-size:.85rem; } }
 </style>
 </head>
 <body>
 
-<header>
+<nav>
   <div class="wrap">
-    <p class="tag">AWS Certified Solutions Architect (SAA-C03)</p>
-    <h1>Palak — AWS &amp; DevOps Engineer</h1>
-    <p class="lead">I deploy, secure, and optimize cloud infrastructure for web applications. Three-plus years of hands-on work with Laravel, AWS, Docker, Jenkins, and NGINX.</p>
+    <a class="brand" href="#top">Palak K.</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#works">DevOps Works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Full Stack Laravel Developer &middot; AWS DevOps Engineer</p>
+    <h1>I build PHP Laravel applications and deploy them to AWS reliably.</h1>
+    <p class="lead">Three years of production work across audit management, e-learning, e-commerce, and travel platforms. I take applications from code to a live, monitored AWS environment with CI/CD, Blue-Green releases, and fast rollback.</p>
+    <div class="stats">
+      <div class="stat"><b>3+ yrs</b><span>Production experience</span></div>
+      <div class="stat"><b>4</b><span>Live production apps</span></div>
+      <div class="stat"><b>&lt; 30 sec</b><span>Rollback time with Blue-Green</span></div>
+      <div class="stat"><b>~50%</b><span>Faster deployments after CI/CD</span></div>
+    </div>
     <div class="btns">
-      <a class="btn-primary" href="#projects">View projects</a>
-      <a class="btn-ghost" href="#contact">Get in touch</a>
+      <a class="btn-primary" href="#projects">See my work</a>
+      <a class="btn-ghost" href="#contact">Hire me</a>
     </div>
   </div>
 </header>
 
-<section id="services">
-  <div class="wrap">
-    <h2>What I can do for you</h2>
-    <ul class="checks">
-      <li>Deploy Laravel and PHP applications to AWS EC2 with a reliable, repeatable setup</li>
-      <li>NGINX reverse proxy with SSL via Let's Encrypt</li>
-      <li>Docker and docker-compose setup for web apps</li>
-      <li>CI/CD pipelines with Jenkins and GitHub Actions</li>
-      <li>Blue-Green deployments for zero-downtime releases</li>
-      <li>AWS security basics: IAM least privilege, security groups, VPC layout</li>
-      <li>Cost-optimized AWS setup and monitoring</li>
-    </ul>
-  </div>
-</section>
-
 <section id="projects">
   <div class="wrap">
-    <h2>Projects</h2>
-    <div class="grid">
+    <h2>Work</h2>
+    <p class="sub">Two categories: PHP and Laravel projects I built and maintained, and the DevOps deployment and troubleshooting work behind them.</p>
 
-      <div class="card">
-        <img src="images/blue-green.png" alt="Blue-Green deployment diagram">
-        <h3>Blue-Green Deployment on AWS</h3>
-        <p>Zero-downtime releases using Docker, NGINX, and AWS, with a switch-over and rollback path.</p>
-        <div class="chips"><span>Docker</span><span>NGINX</span><span>AWS EC2</span></div>
-        <p style="margin-top:12px"><a href="https://github.com/Palak2702/blue-green-deployment-docker-aws-nginx">View on GitHub →</a></p>
+    <div class="tabs" role="tablist">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="php">PHP &amp; Laravel Projects</button>
+      <button data-filter="devops">Deployment &amp; Troubleshooting</button>
+    </div>
+
+    <div class="group-title" data-cat="php">PHP &amp; Laravel Projects</div>
+    <div class="grid" data-cat="php">
+
+      <div class="card" data-cat="php">
+        <img src="images/laravel-architecture.svg" alt="Multi-tenant Laravel architecture diagram" loading="lazy">
+        <div class="body">
+          <h3>Multi-Tenant Audit Management SaaS</h3>
+          <p>Multi-level audit hierarchy with dashboards for enterprise clients.</p>
+          <ul>
+            <li>Four-level hierarchy (process, partner, line of business, location)</li>
+            <li>Role-based access control with Policies, Gates, and Middleware</li>
+            <li>Document storage on AWS S3 with signed URLs</li>
+            <li>Queued report generation and 10+ configurable dashboards</li>
+          </ul>
+          <div class="chips"><span>Laravel 10</span><span>Vue.js 3</span><span>MySQL</span><span>AWS S3</span><span>Queues</span></div>
+        </div>
       </div>
 
-      <div class="card">
-        <img src="images/cicd-laravel.png" alt="CI/CD pipeline screenshot">
-        <h3>CI/CD Pipeline for Laravel</h3>
-        <p>Containerized Laravel app with an automated build and deploy pipeline.</p>
-        <div class="chips"><span>Jenkins</span><span>Docker</span><span>Laravel</span></div>
-        <p style="margin-top:12px"><a href="https://github.com/Palak2702/CICD-Docker-Laravel-app">View on GitHub →</a></p>
+      <div class="card" data-cat="php">
+        <img src="images/laravel-architecture.svg" alt="E-learning platform architecture" loading="lazy">
+        <div class="body">
+          <h3>E-Learning &amp; Course Commerce Platform</h3>
+          <p>Learning and course-purchase platform for schools and individual learners.</p>
+          <ul>
+            <li>Multi-role authentication for admins, instructors, and students (Sanctum)</li>
+            <li>Razorpay payment integration with idempotent webhook handling</li>
+            <li>Video and PDF delivery through S3</li>
+            <li>Queued certificate generation</li>
+          </ul>
+          <div class="chips"><span>Laravel 9</span><span>Razorpay</span><span>Sanctum</span><span>AWS S3</span></div>
+        </div>
       </div>
 
-      <div class="card">
-        <img src="images/cicd-deployment.png" alt="Deployment pipeline screenshot">
-        <h3>CI/CD Pipeline Deployment</h3>
-        <p>Automated pipeline that builds, tests, and deploys application changes.</p>
-        <div class="chips"><span>CI/CD</span><span>AWS</span></div>
-        <p style="margin-top:12px"><a href="https://github.com/Palak2702/CI-CD-Pipeline-Deployment-">View on GitHub →</a></p>
+      <div class="card" data-cat="php">
+        <img src="images/laravel-architecture.svg" alt="LMS single page application architecture" loading="lazy">
+        <div class="body">
+          <h3>Learning Management System (SPA)</h3>
+          <p>Single-page learning portal with a Laravel REST API backend.</p>
+          <ul>
+            <li>Vue.js 3 single-page application over Laravel REST APIs</li>
+            <li>Multi-role authentication and file uploads with progress tracking</li>
+            <li>Async certificate creation with Laravel Queues</li>
+          </ul>
+          <div class="chips"><span>Vue.js 3</span><span>Laravel 9</span><span>REST API</span><span>MySQL</span></div>
+        </div>
       </div>
 
-      <div class="card">
-        <img src="images/ai-platform.png" alt="AI platform architecture">
-        <h3>AI Platform DevOps</h3>
-        <p>Infrastructure and deployment setup for an AI application platform.</p>
-        <div class="chips"><span>DevOps</span><span>Cloud</span></div>
-        <p style="margin-top:12px"><a href="https://github.com/Palak2702/ai-platform-devops">View on GitHub →</a></p>
+      <div class="card" data-cat="php">
+        <img src="images/cicd-pipeline.svg" alt="Dockerized Laravel app CI/CD diagram" loading="lazy">
+        <div class="body">
+          <h3>Dockerized Laravel App with CI/CD</h3>
+          <p>A Laravel application packaged in Docker with automated build and deployment.</p>
+          <ul>
+            <li>Docker image built from the application repository</li>
+            <li>Pipeline pushes images and deploys to EC2 behind Nginx</li>
+          </ul>
+          <div class="chips"><span>PHP</span><span>Laravel</span><span>Docker</span><span>Jenkins</span></div>
+        </div>
       </div>
 
-      <div class="card">
-        <img src="images/chatapp.png" alt="Chat application screenshot">
-        <h3>Full-Stack Chat App</h3>
-        <p>Real-time chat application, containerized and ready to deploy.</p>
-        <div class="chips"><span>Full-stack</span><span>Docker</span></div>
-        <p style="margin-top:12px"><a href="https://github.com/Palak2702/full-stack_chatApp">View on GitHub →</a></p>
+    </div>
+
+    <div class="group-title" id="works" data-cat="devops">Deployment &amp; Troubleshooting Works</div>
+    <div class="grid" data-cat="devops">
+
+      <div class="card" data-cat="devops">
+        <img src="images/blue-green.svg" alt="Blue-Green deployment diagram with NGINX" loading="lazy">
+        <div class="body">
+          <h3>Blue-Green Deployment on AWS</h3>
+          <p>Zero-downtime releases across three EC2 instances behind an Nginx load balancer.</p>
+          <ul>
+            <li>Upstream switch for instant cutover</li>
+            <li>Rollback in under 30 seconds</li>
+            <li>Infrastructure provisioned with CloudFormation (VPC, subnets, EC2, security groups)</li>
+          </ul>
+          <div class="chips"><span>AWS EC2</span><span>Nginx</span><span>CloudFormation</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/cicd-pipeline.svg" alt="Jenkins CI/CD pipeline diagram" loading="lazy">
+        <div class="body">
+          <h3>End-to-End Jenkins CI/CD Pipeline</h3>
+          <p>From a GitHub push to a live deployment with no manual steps.</p>
+          <ul>
+            <li>GitHub webhook triggers the Jenkins build</li>
+            <li>Docker image pushed to Docker Hub, then deployed to EC2</li>
+            <li>Nginx reverse proxy connected to Amazon RDS</li>
+            <li>Deployment time reduced by about 50%</li>
+          </ul>
+          <div class="chips"><span>Jenkins</span><span>Docker</span><span>EC2</span><span>RDS</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/k8s-monitoring.svg" alt="Kubernetes platform with monitoring diagram" loading="lazy">
+        <div class="body">
+          <h3>Kubernetes Platform with Monitoring</h3>
+          <p>Containerized AI platform on Kubernetes with observability and automated deployment.</p>
+          <ul>
+            <li>Helm releases with persistent volumes, ConfigMaps, and Secrets</li>
+            <li>Prometheus, Grafana, and Alertmanager dashboards and alerts</li>
+            <li>GitHub Actions with Helm validation, image scanning, and a self-hosted runner</li>
+            <li>Production path on AWS EKS with Terraform (design stage)</li>
+          </ul>
+          <div class="chips"><span>Kubernetes</span><span>Helm</span><span>Prometheus</span><span>Grafana</span><span>GitHub Actions</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/cicd-pipeline.svg" alt="DevSecOps pipeline diagram" loading="lazy">
+        <div class="body">
+          <h3>DevSecOps Pipeline</h3>
+          <p>Security checks built into every stage of the build and deploy process.</p>
+          <ul>
+            <li>Maven build and tests, SonarQube code scan</li>
+            <li>Trivy scans for filesystem and container images</li>
+            <li>Artifact repository, then deployment to a multi-node Kubernetes cluster with RBAC</li>
+            <li>NGINX Ingress Controller for routing</li>
+          </ul>
+          <div class="chips"><span>Jenkins</span><span>SonarQube</span><span>Trivy</span><span>Kubernetes</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/mysql-incident.svg" alt="Production MySQL incident root-cause diagram" loading="lazy">
+        <div class="body">
+          <h3>Troubleshooting: Production Database Incident</h3>
+          <p>Root-cause analysis and recovery for a blocked production database.</p>
+          <ul>
+            <li>A schema change on an 11M+ row table triggered a full InnoDB rebuild and metadata lock</li>
+            <li>Stuck operation terminated safely and availability restored</li>
+            <li>Service recovered through a ranged backup strategy</li>
+          </ul>
+          <div class="chips"><span>MySQL</span><span>RDS</span><span>Root cause analysis</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/k8s-monitoring.svg" alt="Kubernetes node failure recovery diagram" loading="lazy">
+        <div class="body">
+          <h3>Troubleshooting: Kubernetes Node Failures</h3>
+          <p>Diagnosed and recovered scheduling failures in a local cluster.</p>
+          <ul>
+            <li>Traced failures to Docker and host issues on the cluster</li>
+            <li>Restored workloads and added probes for reliability</li>
+          </ul>
+          <div class="chips"><span>Kubernetes</span><span>Docker</span><span>Probes</span></div>
+        </div>
+      </div>
+
+      <div class="card" data-cat="devops">
+        <img src="images/cicd-pipeline.svg" alt="Payment webhook reliability diagram" loading="lazy">
+        <div class="body">
+          <h3>Troubleshooting: Payment Callback Failures</h3>
+          <p>Made payment webhooks reliable under retries and duplicate delivery.</p>
+          <ul>
+            <li>Idempotent webhook handling for Razorpay callbacks</li>
+            <li>Production payment callback failures reduced by about 30%</li>
+          </ul>
+          <div class="chips"><span>Razorpay</span><span>Webhooks</span><span>Laravel</span></div>
+        </div>
       </div>
 
     </div>
   </div>
 </section>
 
-<section id="about">
+<section id="about" class="about">
   <div class="wrap">
     <h2>About</h2>
-    <p class="lead">I started as a PHP Laravel developer and began running production deployments myself: Jenkins pipelines, Docker containers, Blue-Green releases, and AWS EC2, RDS, VPC, and IAM. That mix of application and infrastructure work is what I bring to your project. I hold a B.Tech in Electrical Engineering and am based in Jaipur, India.</p>
+    <p>I started as a PHP Laravel developer and began running production deployments myself: Jenkins pipelines, Docker containers, Blue-Green releases, and AWS EC2, RDS, VPC, IAM, and S3. That combination of application and infrastructure work is what I bring to a project.</p>
+    <p>I hold a B.Tech in Electrical Engineering (Arya College of Engineering &amp; IT, Jaipur, CGPA 8.5) and am based in Jaipur, India.</p>
+    <div class="certs">
+      <span>AWS Certified Solutions Architect &ndash; Associate (SAA-C03)</span>
+    </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p class="lead">Message me before ordering and I'll walk you through the scope for free.</p>
-    <div class="btns">
-      <a class="btn-primary" href="https://www.upwork.com/">Hire me on Upwork</a>
-      <a class="btn-ghost" href="https://github.com/Palak2702">GitHub</a>
-      <a class="btn-ghost" href="https://www.linkedin.com/in/palak-khandelwal-036205203">LinkedIn</a>
+    <p class="sub">Message me before ordering and I'll go over the scope with you for free.</p>
+    <div class="contact-links">
+      <a href="mailto:khandelwalpalak175@gmail.com">Email</a>
+      <a href="https://github.com/Palak2702">GitHub</a>
+      <a href="https://www.linkedin.com/in/palak-khandelwal-036205203">LinkedIn</a>
     </div>
   </div>
 </section>
 
-<footer>© Palak · Built with plain HTML</footer>
+<footer>&copy; Palak Khandelwal &middot; Jaipur, India</footer>
 
+<script>
+  const buttons = document.querySelectorAll('.tabs button');
+  const items = document.querySelectorAll('[data-cat]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      buttons.forEach(b => b.classList.toggle('active', b === btn));
+      items.forEach(el => {
+        const show = f === 'all' || el.dataset.cat === f;
+        el.classList.toggle('hidden', !show);
+      });
+    });
+  });
+</script>
 </body>
 </html>
